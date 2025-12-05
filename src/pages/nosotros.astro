@@ -1,0 +1,206 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Button from '../components/Button.astro';
+import { Icon } from 'astro-icon/components';
+
+const phone = '3505880518';
+
+const values = [
+  {
+    icon: 'zap',
+    title: 'Innovación',
+    description: 'Utilizamos las últimas tecnologías y metodologías para ofrecer soluciones modernas y eficientes.'
+  },
+  {
+    icon: 'target',
+    title: 'Compromiso',
+    description: 'Nos comprometemos con cada proyecto como si fuera propio, garantizando resultados de calidad.'
+  },
+  {
+    icon: 'users',
+    title: 'Cercanía',
+    description: 'Mantenemos una comunicación constante y transparente con nuestros clientes en todo momento.'
+  },
+  {
+    icon: 'trending-up',
+    title: 'Crecimiento',
+    description: 'Buscamos el crecimiento continuo, tanto de nuestros clientes como de nuestro equipo.'
+  }
+];
+
+const timeline = [
+  { year: '2019', event: 'Inicio de operaciones' },
+  { year: '2020', event: 'Expansión de servicios digitales' },
+  { year: '2022', event: '+100 proyectos completados' },
+  { year: '2024', event: 'Consolidación en el mercado' }
+];
+---
+
+<Layout 
+  title="Nosotros" 
+  description="Conoce a DigitalSoluciones, tu aliado tecnológico en Bogotá. Equipo profesional dedicado a soluciones informáticas de calidad."
+>
+  <!-- Header -->
+  <section class="relative py-24 overflow-hidden">
+    <div class="absolute inset-0 bg-dark">
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(0,255,170,0.08)_0%,transparent_50%)]"></div>
+      <div class="absolute top-0 right-1/4 w-96 h-96 bg-primary/5 rounded-full blur-[120px]"></div>
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-dark"></div>
+    
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <span class="inline-block text-primary/80 text-xs font-semibold tracking-[0.3em] uppercase mb-4 border border-primary/20 px-4 py-2 rounded-full">
+        // Nosotros
+      </span>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-light mb-6">
+        Sobre <span class="text-primary">DigitalSoluciones</span>
+      </h1>
+      <p class="text-light/60 max-w-2xl mx-auto text-lg">
+        Somos un equipo de profesionales apasionados por la tecnología, 
+        comprometidos con brindar soluciones que impulsen tu éxito.
+      </p>
+    </div>
+  </section>
+
+  <!-- About Content -->
+  <section class="py-16 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold text-light mb-6">
+            Tecnología al servicio de <span class="text-primary">tu visión</span>
+          </h2>
+          <div class="space-y-4 text-light/60 leading-relaxed">
+            <p>
+              En <span class="text-primary font-medium">DigitalSoluciones</span> creemos que la tecnología 
+              debe ser una herramienta que potencie tu negocio, no una barrera. Por eso, nos especializamos 
+              en hacer accesibles las soluciones digitales para empresas y particulares en Bogotá.
+            </p>
+            <p>
+              Nuestro equipo combina experiencia técnica con un profundo entendimiento de las necesidades 
+              de nuestros clientes. Desde el desarrollo de tu sitio web hasta la reparación de tus equipos, 
+              cada servicio está diseñado para agregar valor real a tu día a día.
+            </p>
+            <p>
+              Nos diferenciamos por nuestra atención personalizada y nuestro compromiso con la excelencia. 
+              No solo resolvemos problemas: construimos relaciones duraderas basadas en la confianza y 
+              los resultados.
+            </p>
+          </div>
+          
+          <div class="mt-8">
+            <Button href="/contacto" variant="primary">
+              <span class="flex items-center gap-2">
+                Trabajemos juntos
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </span>
+            </Button>
+          </div>
+        </div>
+        
+        <div class="relative">
+          <!-- Tech visual -->
+          <div class="relative aspect-square max-w-md mx-auto">
+            <div class="absolute inset-0 border border-primary/20 rounded-2xl transform rotate-2"></div>
+            <div class="absolute inset-0 border border-primary/10 rounded-2xl transform -rotate-2"></div>
+            <div class="absolute inset-4 bg-gradient-to-br from-primary/10 to-secondary/5 rounded-xl overflow-hidden">
+              <!-- Code-like decoration -->
+              <div class="p-6 font-mono text-xs text-primary/50">
+                <div class="mb-2"><span class="text-secondary/70">const</span> <span class="text-light/70">mission</span> = {`{`}</div>
+                <div class="pl-4 text-light/50">goal: <span class="text-primary">"innovar"</span>,</div>
+                <div class="pl-4 text-light/50">passion: <span class="text-primary">"tecnología"</span>,</div>
+                <div class="pl-4 text-light/50">focus: <span class="text-primary">"clientes"</span></div>
+                <div>{`}`};</div>
+              </div>
+              
+              <div class="absolute bottom-6 left-6 right-6">
+                <div class="flex items-center gap-3 p-4 bg-dark/50 rounded-lg border border-light/10">
+                  <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center">
+                    <Icon name="lucide:zap" class="w-5 h-5 text-primary" />
+                  </div>
+                  <div>
+                    <div class="text-light font-semibold text-sm">DigitalSoluciones</div>
+                    <div class="text-light/50 text-xs">Bogotá, Colombia</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="absolute -top-4 -right-4 w-8 h-8 border-t-2 border-r-2 border-primary/30"></div>
+            <div class="absolute -bottom-4 -left-4 w-8 h-8 border-b-2 border-l-2 border-primary/30"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="py-16 relative">
+    <div class="absolute inset-0">
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(0,255,170,0.05)_0%,transparent_60%)]"></div>
+    </div>
+    
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="inline-block text-primary/80 text-xs font-semibold tracking-[0.3em] uppercase mb-4 border border-primary/20 px-4 py-2 rounded-full">
+          ★ Valores
+        </span>
+        <h2 class="text-3xl md:text-4xl font-bold text-light">
+          Lo que nos <span class="text-primary">define</span>
+        </h2>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        {values.map((value) => (
+          <div class="group bg-dark/30 border border-light/5 rounded-2xl p-6 hover:border-primary/30 transition-all duration-500 text-center">
+            <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mx-auto mb-5 group-hover:bg-primary/20 transition-colors">
+              <Icon name={`lucide:${value.icon}`} class="w-8 h-8 text-primary" />
+            </div>
+            <h3 class="text-lg font-semibold text-light mb-2 group-hover:text-primary transition-colors">
+              {value.title}
+            </h3>
+            <p class="text-light/50 text-sm">{value.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="py-16 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="inline-block text-primary/80 text-xs font-semibold tracking-[0.3em] uppercase mb-4 border border-primary/20 px-4 py-2 rounded-full">
+          ◷ Trayectoria
+        </span>
+        <h2 class="text-3xl md:text-4xl font-bold text-light">
+          Nuestra <span class="text-primary">historia</span>
+        </h2>
+      </div>
+      
+      <div class="relative">
+        <!-- Timeline line -->
+        <div class="absolute left-1/2 top-0 bottom-0 w-[1px] bg-gradient-to-b from-primary/50 via-primary/20 to-transparent hidden md:block"></div>
+        
+        <div class="space-y-8 md:space-y-0">
+          {timeline.map((item, index) => (
+            <div class={`relative flex flex-col md:flex-row items-center gap-4 ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
+              <div class={`flex-1 ${index % 2 === 0 ? 'md:text-right md:pr-12' : 'md:text-left md:pl-12'}`}>
+                <div class="bg-dark/50 border border-light/10 rounded-xl p-6 inline-block hover:border-primary/30 transition-all duration-300">
+                  <div class="text-2xl font-bold text-primary mb-1">{item.year}</div>
+                  <div class="text-light/70">{item.event}</div>
+                </div>
+              </div>
+              
+              <div class="w-4 h-4 bg-primary rounded-full border-4 border-dark z-10 hidden md:block"></div>
+              
+              <div class="flex-1 hidden md:block"></div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

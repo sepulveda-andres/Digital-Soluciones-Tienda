@@ -1,0 +1,131 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { Icon } from 'astro-icon/components';
+
+const services = [
+  {
+    icon: 'globe',
+    title: 'Desarrollo Web',
+    description: 'Creamos sitios web modernos, rápidos y responsivos que impulsan tu presencia digital. Desde landing pages hasta aplicaciones web complejas con las últimas tecnologías.'
+  },
+  {
+    icon: 'lightbulb',
+    title: 'Asesorías Tecnológicas',
+    description: 'Te guiamos en la implementación de soluciones tecnológicas para optimizar los procesos de tu negocio. Análisis, planificación y estrategia digital.'
+  },
+  {
+    icon: 'book-open',
+    title: 'Tutorías de Programación',
+    description: 'Aprende programación, diseño web y tecnología con nuestras tutorías personalizadas. Desde principiantes hasta nivel avanzado en diversos lenguajes.'
+  },
+  {
+    icon: 'laptop',
+    title: 'Reparación de PCs',
+    description: 'Diagnosticamos y reparamos tu computador. Mantenimiento preventivo, actualización de hardware y software, eliminación de virus y optimización.'
+  },
+  {
+    icon: 'smartphone',
+    title: 'Reparación de Móviles',
+    description: 'Reparamos pantallas, baterías, conectores y más. Recuperación de datos y solución de problemas de software en smartphones y tablets.'
+  },
+  {
+    icon: 'wrench',
+    title: 'Soporte Técnico',
+    description: 'Asistencia técnica remota y presencial para resolver problemas informáticos. Configuración de redes, instalación de software y mantenimiento.'
+  },
+  {
+    icon: 'shield',
+    title: 'Seguridad Informática',
+    description: 'Protege tu información con nuestras soluciones de seguridad. Antivirus, firewalls, backups y recuperación de datos.'
+  },
+  {
+    icon: 'cloud',
+    title: 'Soluciones Cloud',
+    description: 'Migración y gestión de servicios en la nube. Google Workspace, Microsoft 365, almacenamiento y aplicaciones cloud.'
+  }
+];
+
+---
+
+<Layout 
+  title="Servicios" 
+  description="Servicios de desarrollo web, asesorías, tutorías y reparación de equipos electrónicos en Bogotá, Colombia."
+>
+  <!-- Header -->
+  <section class="relative py-24 overflow-hidden">
+    <div class="absolute inset-0 bg-dark">
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(0,255,170,0.08)_0%,transparent_50%)]">
+      </div>
+      <div class="absolute top-0 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-[120px]"></div>
+      <div class="absolute bottom-0 right-1/4 w-80 h-80 bg-secondary/5 rounded-full blur-[100px]"></div>
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-dark"></div>
+    
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <span class="inline-block text-primary/80 text-xs font-semibold tracking-[0.3em] uppercase mb-4 border border-primary/20 px-4 py-2 rounded-full">
+        &lt;/&gt; Servicios
+      </span>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-light mb-6">
+        Nuestros <span class="text-primary">Servicios</span>
+      </h1>
+      <p class="text-light/60 max-w-2xl mx-auto text-lg">
+        Soluciones integrales en tecnología para particulares y empresas. 
+        Calidad, innovación y profesionalismo en cada proyecto.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="py-16 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        {services.map((service) => (
+          <article class="group relative bg-dark/30 border border-light/5 rounded-2xl p-6 hover:border-primary/30 transition-all duration-500 overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            
+            <div class="relative z-10">
+              <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors duration-300">
+                <Icon name={`lucide:${service.icon}`} class="w-7 h-7 text-primary" />
+              </div>
+              <h3 class="text-lg font-semibold text-light mb-3 group-hover:text-primary transition-colors duration-300">
+                {service.title}
+              </h3>
+              <p class="text-light/50 text-sm leading-relaxed">
+                {service.description}
+              </p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="py-16 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="inline-block text-primary/80 text-xs font-semibold tracking-[0.3em] uppercase mb-4 border border-primary/20 px-4 py-2 rounded-full">
+          → Proceso
+        </span>
+        <h2 class="text-3xl md:text-4xl font-bold text-light">
+          Cómo <span class="text-primary">trabajamos</span>
+        </h2>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+        {[
+          { step: '01', title: 'Consulta', desc: 'Analizamos tus necesidades y objetivos' },
+          { step: '02', title: 'Propuesta', desc: 'Diseñamos la mejor solución para ti' },
+          { step: '03', title: 'Ejecución', desc: 'Implementamos con precisión y calidad' },
+          { step: '04', title: 'Soporte', desc: 'Te acompañamos después de la entrega' }
+        ].map((item) => (
+          <div class="relative text-center">
+            <div class="text-5xl font-bold text-primary/20 mb-4">{item.step}</div>
+            <h3 class="text-lg font-semibold text-light mb-2">{item.title}</h3>
+            <p class="text-light/50 text-sm">{item.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

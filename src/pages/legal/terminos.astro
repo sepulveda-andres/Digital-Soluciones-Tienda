@@ -1,0 +1,272 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { Icon } from 'astro-icon/components';
+
+const lastUpdated = '5 de diciembre de 2025';
+---
+
+<Layout 
+  title="Términos y Condiciones | DigitalSoluciones" 
+  description="Términos y condiciones de uso de los servicios de DigitalSoluciones. Desarrollo web, consultoría, tutorías y reparación de equipos en Bogotá."
+>
+  <!-- Hero -->
+  <section class="relative pt-32 pb-16 overflow-hidden">
+    <div class="absolute inset-0">
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(0,255,170,0.08)_0%,transparent_50%)]"></div>
+    </div>
+    
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <span class="inline-flex items-center gap-2 text-primary/80 text-xs font-semibold tracking-[0.3em] uppercase mb-4 border border-primary/20 px-4 py-2 rounded-full">
+        <Icon name="lucide:scroll" class="w-4 h-4" />
+        Legal
+      </span>
+      <h1 class="text-4xl md:text-5xl font-bold text-light mb-6">
+        Términos y <span class="text-primary">Condiciones</span>
+      </h1>
+      <p class="text-light/60 text-sm">
+        Última actualización: {lastUpdated}
+      </p>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section class="py-16 relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="prose prose-invert prose-primary max-w-none">
+        <div class="bg-dark/50 border border-light/10 rounded-2xl p-8 md:p-12 space-y-8">
+          
+          <div class="p-4 bg-secondary/5 border border-secondary/20 rounded-lg">
+            <p class="text-light/70 text-sm leading-relaxed">
+              <strong class="text-light">Marco Normativo:</strong> Estos términos se rigen por la legislación colombiana, 
+              incluyendo el Código Civil, Código de Comercio, Ley 1480 de 2011 (Estatuto del Consumidor), Ley 1581 de 2012 
+              (Protección de Datos), Ley 527 de 1999 (Comercio Electrónico), y demás normas aplicables.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:info" class="w-6 h-6 text-primary" />
+              Información General
+            </h2>
+            <p class="text-light/70 leading-relaxed mb-4">
+              Los presentes Términos y Condiciones constituyen un contrato vinculante entre usted (el "Cliente") 
+              y <span class="text-primary font-medium">DigitalSoluciones</span> (el "Prestador"). Al contratar 
+              nuestros servicios, utilizar nuestro sitio web o comunicarse con nosotros, usted declara haber 
+              leído, entendido y aceptado estos términos en su totalidad.
+            </p>
+            <div class="p-4 bg-primary/5 border border-primary/20 rounded-lg">
+              <p class="text-light/70">
+                <strong class="text-light">Prestador:</strong> DigitalSoluciones<br>
+                <strong class="text-light">Domicilio:</strong> Bogotá D.C., Colombia<br>
+                <strong class="text-light">Correo:</strong> info@digitalsoluciones.com<br>
+                <strong class="text-light">Teléfono:</strong> +57 350 588 0518
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:briefcase" class="w-6 h-6 text-primary" />
+              Servicios Ofrecidos
+            </h2>
+            <p class="text-light/70 leading-relaxed mb-4">
+              DigitalSoluciones ofrece los siguientes servicios profesionales en tecnología:
+            </p>
+            <ul class="space-y-3 text-light/70">
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:globe" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Desarrollo Web:</strong> Diseño, desarrollo y mantenimiento de sitios web, landing pages y aplicaciones web.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:lightbulb" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Consultoría Informática:</strong> Asesoramiento tecnológico, transformación digital y optimización de procesos.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:book-open" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Tutorías:</strong> Capacitación personalizada en programación, ofimática, herramientas digitales y tecnología.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:laptop" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Reparación de PCs:</strong> Diagnóstico, mantenimiento preventivo y correctivo de computadores de escritorio y portátiles.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:smartphone" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Reparación de Celulares:</strong> Servicio técnico para smartphones y tablets (pantallas, baterías, software).</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:file-check" class="w-6 h-6 text-primary" />
+              Contratación de Servicios
+            </h2>
+            <div class="space-y-4 text-light/70 leading-relaxed">
+              <p>
+                Conforme al artículo 46 de la Ley 1480 de 2011 (Estatuto del Consumidor), el proceso de 
+                contratación es el siguiente:
+              </p>
+              <ol class="space-y-2 list-decimal list-inside">
+                <li>El cliente solicita información o cotización a través de nuestros canales.</li>
+                <li>DigitalSoluciones envía propuesta comercial con alcance, tiempo y precio.</li>
+                <li>El cliente acepta la propuesta por escrito (email, WhatsApp o documento).</li>
+                <li>Se realiza el pago del anticipo según lo acordado.</li>
+                <li>Se inicia la prestación del servicio conforme al cronograma.</li>
+              </ol>
+              <p>
+                La aceptación de la propuesta comercial constituye un contrato de prestación de servicios 
+                conforme al artículo 1495 del Código Civil colombiano.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:credit-card" class="w-6 h-6 text-primary" />
+              Precios y Forma de Pago
+            </h2>
+            <ul class="space-y-3 text-light/70">
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span>Los precios serán cotizados de forma individual según el servicio solicitado.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span>Para proyectos de desarrollo web, se requiere un anticipo del 50% para iniciar el trabajo.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span>El pago puede realizarse mediante transferencia bancaria, Nequi o Daviplata.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span>Los servicios de reparación se pagan una vez completado el trabajo.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:shield" class="w-6 h-6 text-primary" />
+              Garantías
+            </h2>
+            <div class="space-y-4">
+              <div class="p-4 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold mb-2 flex items-center gap-2">
+                  <Icon name="lucide:globe" class="w-4 h-4 text-primary" />
+                  Desarrollo Web
+                </h4>
+                <p class="text-light/60 text-sm">
+                  30 días de garantía para corrección de errores funcionales después de la entrega final.
+                </p>
+              </div>
+              <div class="p-4 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold mb-2 flex items-center gap-2">
+                  <Icon name="lucide:laptop" class="w-4 h-4 text-primary" />
+                  Reparación de Equipos
+                </h4>
+                <p class="text-light/60 text-sm">
+                  30 días de garantía sobre la reparación realizada, cubriendo el mismo problema.
+                </p>
+              </div>
+              <div class="p-4 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold mb-2 flex items-center gap-2">
+                  <Icon name="lucide:wrench" class="w-4 h-4 text-primary" />
+                  Repuestos
+                </h4>
+                <p class="text-light/60 text-sm">
+                  La garantía de repuestos depende del fabricante y será informada al momento de la cotización.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:alert-triangle" class="w-6 h-6 text-primary" />
+              Limitación de Responsabilidad
+            </h2>
+            <ul class="space-y-3 text-light/70">
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span>No nos hacemos responsables por pérdida de datos. Recomendamos realizar respaldos antes de cualquier reparación.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span>La garantía no cubre daños causados por mal uso, golpes, líquidos o manipulación por terceros.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span>Los tiempos de entrega son estimados y pueden variar según la complejidad del trabajo.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:copyright" class="w-6 h-6 text-primary" />
+              Propiedad Intelectual
+            </h2>
+            <p class="text-light/70 leading-relaxed">
+              El código fuente y diseños desarrollados específicamente para el cliente serán de su 
+              propiedad una vez completado el pago total. DigitalSoluciones se reserva el derecho 
+              de utilizar el proyecto como referencia en su portafolio, salvo acuerdo contrario 
+              por escrito.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:x-circle" class="w-6 h-6 text-primary" />
+              Cancelaciones
+            </h2>
+            <ul class="space-y-3 text-light/70">
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span>El cliente puede cancelar un proyecto antes de su inicio con reembolso completo del anticipo.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span>Una vez iniciado el trabajo, el anticipo no será reembolsable.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span>Los equipos en reparación deben ser reclamados en un plazo de 60 días. Después de este período, no nos hacemos responsables.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:scale" class="w-6 h-6 text-primary" />
+              Ley Aplicable
+            </h2>
+            <p class="text-light/70 leading-relaxed">
+              Estos Términos y Condiciones se rigen por las leyes de la República de Colombia. 
+              Cualquier controversia será sometida a la jurisdicción de los tribunales competentes 
+              de la ciudad de Bogotá D.C.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:mail" class="w-6 h-6 text-primary" />
+              Contacto
+            </h2>
+            <p class="text-light/70 leading-relaxed mb-4">
+              Para cualquier consulta sobre estos términos y condiciones, puede contactarnos:
+            </p>
+            <div class="p-4 bg-primary/5 border border-primary/20 rounded-lg">
+              <p class="text-light/70">
+                <strong class="text-light">Correo electrónico:</strong> info@digitalsoluciones.com<br>
+                <strong class="text-light">WhatsApp:</strong> +57 350 588 0518<br>
+                <strong class="text-light">Ubicación:</strong> Bogotá, Colombia
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,365 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { Icon } from 'astro-icon/components';
+
+const lastUpdated = '5 de diciembre de 2025';
+---
+
+<Layout 
+  title="Tratamiento de Datos | DigitalSoluciones" 
+  description="Política de tratamiento de datos personales de DigitalSoluciones según la Ley 1581 de 2012 de Colombia."
+>
+  <!-- Hero -->
+  <section class="relative pt-32 pb-16 overflow-hidden">
+    <div class="absolute inset-0">
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(0,255,170,0.08)_0%,transparent_50%)]"></div>
+    </div>
+    
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <span class="inline-flex items-center gap-2 text-primary/80 text-xs font-semibold tracking-[0.3em] uppercase mb-4 border border-primary/20 px-4 py-2 rounded-full">
+        <Icon name="lucide:file-text" class="w-4 h-4" />
+        Legal
+      </span>
+      <h1 class="text-4xl md:text-5xl font-bold text-light mb-6">
+        Tratamiento de <span class="text-primary">Datos</span>
+      </h1>
+      <p class="text-light/60 text-sm">
+        Última actualización: {lastUpdated}
+      </p>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section class="py-16 relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="prose prose-invert prose-primary max-w-none">
+        <div class="bg-dark/50 border border-light/10 rounded-2xl p-8 md:p-12 space-y-8">
+          
+          <div class="p-4 bg-secondary/5 border border-secondary/20 rounded-lg">
+            <p class="text-light/70 text-sm leading-relaxed">
+              <strong class="text-light">Fundamento Legal:</strong> La presente política se establece en cumplimiento 
+              de la Ley Estatutaria 1581 de 2012 "Por la cual se dictan disposiciones generales para la protección 
+              de datos personales", el Decreto 1377 de 2013 (compilado en el Decreto Único Reglamentario 1074 de 2015), 
+              y la Circular Externa 002 de 2015 de la Superintendencia de Industria y Comercio.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:building" class="w-6 h-6 text-primary" />
+              Identificación del Responsable
+            </h2>
+            <p class="text-light/70 leading-relaxed mb-4">
+              En cumplimiento del artículo 13 del Decreto 1377 de 2013, se identifica al responsable del tratamiento:
+            </p>
+            <div class="p-4 bg-primary/5 border border-primary/20 rounded-lg">
+              <p class="text-light/70">
+                <strong class="text-light">Denominación:</strong> DigitalSoluciones<br>
+                <strong class="text-light">NIT:</strong> [Pendiente de registro]<br>
+                <strong class="text-light">Domicilio:</strong> Bogotá D.C., Colombia<br>
+                <strong class="text-light">Correo electrónico:</strong> info@digitalsoluciones.com<br>
+                <strong class="text-light">Teléfono:</strong> +57 350 588 0518<br>
+                <strong class="text-light">Sitio web:</strong> www.digitalsoluciones.com
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:book-open" class="w-6 h-6 text-primary" />
+              Definiciones (Art. 3, Ley 1581/2012)
+            </h2>
+            <ul class="space-y-3 text-light/70 text-sm">
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:chevron-right" class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Autorización:</strong> Consentimiento previo, expreso e informado del titular para el tratamiento de sus datos.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:chevron-right" class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Base de datos:</strong> Conjunto organizado de datos personales objeto de tratamiento.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:chevron-right" class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Dato personal:</strong> Información vinculada a una persona natural que permite identificarla.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:chevron-right" class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Titular:</strong> Persona natural cuyos datos personales son objeto de tratamiento.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:chevron-right" class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Tratamiento:</strong> Cualquier operación sobre datos personales (recolección, almacenamiento, uso, circulación, supresión).</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:chevron-right" class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Encargado:</strong> Persona que realiza el tratamiento por cuenta del responsable.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:scale" class="w-6 h-6 text-primary" />
+              Principios del Tratamiento (Art. 4, Ley 1581/2012)
+            </h2>
+            <p class="text-light/70 leading-relaxed mb-4">
+              El tratamiento de datos personales se rige por los siguientes principios:
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              <div class="p-3 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold text-sm mb-1">Legalidad</h4>
+                <p class="text-light/60 text-xs">Actividad reglada, sujeta a la ley.</p>
+              </div>
+              <div class="p-3 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold text-sm mb-1">Finalidad</h4>
+                <p class="text-light/60 text-xs">Propósito legítimo informado al titular.</p>
+              </div>
+              <div class="p-3 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold text-sm mb-1">Libertad</h4>
+                <p class="text-light/60 text-xs">Consentimiento previo, expreso e informado.</p>
+              </div>
+              <div class="p-3 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold text-sm mb-1">Veracidad</h4>
+                <p class="text-light/60 text-xs">Información veraz, completa y actualizada.</p>
+              </div>
+              <div class="p-3 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold text-sm mb-1">Transparencia</h4>
+                <p class="text-light/60 text-xs">Derecho a obtener información en cualquier momento.</p>
+              </div>
+              <div class="p-3 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold text-sm mb-1">Seguridad</h4>
+                <p class="text-light/60 text-xs">Medidas técnicas para evitar acceso no autorizado.</p>
+              </div>
+              <div class="p-3 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold text-sm mb-1">Confidencialidad</h4>
+                <p class="text-light/60 text-xs">Reserva de la información tratada.</p>
+              </div>
+              <div class="p-3 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold text-sm mb-1">Acceso Restringido</h4>
+                <p class="text-light/60 text-xs">Solo personas autorizadas acceden a los datos.</p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:target" class="w-6 h-6 text-primary" />
+              Finalidades del Tratamiento
+            </h2>
+            <p class="text-light/70 leading-relaxed mb-4">
+              Conforme al principio de finalidad (Art. 4 literal b), los datos serán tratados para:
+            </p>
+            <div class="space-y-4">
+              <div>
+                <h4 class="text-light font-semibold mb-2">Finalidades Necesarias:</h4>
+                <ul class="space-y-2 text-light/70">
+                  <li class="flex items-start gap-3">
+                    <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                    <span>Ejecución del contrato de prestación de servicios (desarrollo web, consultoría, tutorías, reparaciones).</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                    <span>Comunicación sobre estado de proyectos, cotizaciones y servicios técnicos.</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                    <span>Cumplimiento de obligaciones legales, contables y tributarias (Art. 10 literal a, Ley 1581/2012).</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                    <span>Atención de requerimientos judiciales o administrativos.</span>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="text-light font-semibold mb-2">Finalidades Opcionales (con autorización):</h4>
+                <ul class="space-y-2 text-light/70">
+                  <li class="flex items-start gap-3">
+                    <Icon name="lucide:check" class="w-5 h-5 text-secondary mt-0.5 flex-shrink-0" />
+                    <span>Envío de información comercial, promociones y novedades de servicios.</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Icon name="lucide:check" class="w-5 h-5 text-secondary mt-0.5 flex-shrink-0" />
+                    <span>Encuestas de satisfacción y mejora del servicio.</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Icon name="lucide:check" class="w-5 h-5 text-secondary mt-0.5 flex-shrink-0" />
+                    <span>Estudios de mercado y análisis estadísticos.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:user" class="w-6 h-6 text-primary" />
+              Categorías de Datos Tratados
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="p-4 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold mb-2">Datos de Identificación</h4>
+                <ul class="text-light/60 text-sm space-y-1">
+                  <li>• Nombre completo</li>
+                  <li>• Cédula de ciudadanía/extranjería</li>
+                  <li>• Dirección de domicilio</li>
+                  <li>• Fecha de nacimiento (opcional)</li>
+                </ul>
+              </div>
+              <div class="p-4 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold mb-2">Datos de Contacto</h4>
+                <ul class="text-light/60 text-sm space-y-1">
+                  <li>• Correo electrónico</li>
+                  <li>• Teléfono fijo/celular</li>
+                  <li>• WhatsApp</li>
+                  <li>• Redes sociales (opcional)</li>
+                </ul>
+              </div>
+              <div class="p-4 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold mb-2">Datos Técnicos de Equipos</h4>
+                <ul class="text-light/60 text-sm space-y-1">
+                  <li>• Marca, modelo y serial</li>
+                  <li>• IMEI (dispositivos móviles)</li>
+                  <li>• Especificaciones técnicas</li>
+                  <li>• Historial de reparaciones</li>
+                </ul>
+              </div>
+              <div class="p-4 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold mb-2">Datos de Navegación</h4>
+                <ul class="text-light/60 text-sm space-y-1">
+                  <li>• Dirección IP</li>
+                  <li>• Cookies y tecnologías similares</li>
+                  <li>• Páginas visitadas</li>
+                  <li>• Tipo de dispositivo/navegador</li>
+                </ul>
+              </div>
+            </div>
+            <p class="text-light/60 text-sm mt-4 italic">
+              <strong>Nota:</strong> No tratamos datos sensibles (Art. 5 Ley 1581/2012) ni datos de menores de edad sin 
+              autorización de representantes legales (Art. 7 Ley 1581/2012).
+            </p>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:file-signature" class="w-6 h-6 text-primary" />
+              Autorización del Titular
+            </h2>
+            <p class="text-light/70 leading-relaxed mb-4">
+              Conforme al artículo 9 de la Ley 1581 de 2012 y el artículo 7 del Decreto 1377 de 2013, 
+              la autorización puede obtenerse de las siguientes formas:
+            </p>
+            <ul class="space-y-2 text-light/70">
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Por escrito:</strong> Documento físico o electrónico firmado.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">De forma oral:</strong> Grabación de voz o registro verificable.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:check" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Conducta inequívoca:</strong> Acciones que permitan concluir la autorización.</span>
+              </li>
+            </ul>
+            <p class="text-light/70 leading-relaxed mt-4">
+              La autorización incluirá: identificación del responsable, finalidades, derechos del titular, 
+              y carácter facultativo de las respuestas.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:shield-check" class="w-6 h-6 text-primary" />
+              Derechos de los Titulares (Art. 8, Ley 1581/2012)
+            </h2>
+            <ul class="space-y-3 text-light/70">
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:eye" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Acceso:</strong> Conocer y acceder gratuitamente a sus datos personales, al menos una vez cada mes calendario.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:edit" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Actualización y Rectificación:</strong> Corregir datos parciales, inexactos, incompletos, fraccionados o que induzcan a error.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:trash-2" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Supresión:</strong> Solicitar la eliminación de datos cuando no se respeten los principios o sea revocada la autorización.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:x-circle" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Revocación:</strong> Revocar la autorización y/o solicitar la supresión del dato en cualquier momento.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <Icon name="lucide:alert-circle" class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                <span><strong class="text-light">Queja ante la SIC:</strong> Presentar quejas ante la Superintendencia de Industria y Comercio por infracciones.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:clock" class="w-6 h-6 text-primary" />
+              Vigencia de las Bases de Datos
+            </h2>
+            <p class="text-light/70 leading-relaxed">
+              Conforme al artículo 11 del Decreto 1377 de 2013, los datos serán conservados durante el 
+              tiempo razonable y necesario para la finalidad autorizada, y conforme a disposiciones legales 
+              aplicables. Para efectos tributarios y comerciales: mínimo 10 años (Art. 28 Código de Comercio). 
+              Cumplida la finalidad, se procederá a la supresión segura de los datos.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:send" class="w-6 h-6 text-primary" />
+              Procedimiento de Consultas y Reclamos
+            </h2>
+            <p class="text-light/70 leading-relaxed mb-4">
+              Conforme a los artículos 14 y 15 de la Ley 1581 de 2012:
+            </p>
+            <div class="space-y-4">
+              <div class="p-4 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold mb-2">Consultas (Art. 14)</h4>
+                <p class="text-light/60 text-sm">
+                  Respuesta máxima: <strong class="text-light">10 días hábiles</strong> desde la recepción. 
+                  Si no es posible responder, se informará al interesado con indicación de los motivos y 
+                  nueva fecha (máximo 5 días hábiles adicionales).
+                </p>
+              </div>
+              <div class="p-4 bg-light/5 rounded-lg border border-light/10">
+                <h4 class="text-light font-semibold mb-2">Reclamos (Art. 15)</h4>
+                <p class="text-light/60 text-sm">
+                  Respuesta máxima: <strong class="text-light">15 días hábiles</strong> desde la recepción. 
+                  Si está incompleto, se requerirá al interesado para subsanar en los 5 días siguientes.
+                </p>
+              </div>
+            </div>
+            <div class="mt-4 p-4 bg-primary/5 border border-primary/20 rounded-lg">
+              <p class="text-light/70">
+                <strong class="text-light">Canal de atención:</strong> info@digitalsoluciones.com<br>
+                <strong class="text-light">Asunto:</strong> [CONSULTA] o [RECLAMO] - Datos Personales<br>
+                <strong class="text-light">Incluir:</strong> Nombre, cédula, descripción, datos de contacto
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-bold text-light mb-4 flex items-center gap-3">
+              <Icon name="lucide:settings" class="w-6 h-6 text-primary" />
+              Modificaciones a la Política
+            </h2>
+            <p class="text-light/70 leading-relaxed">
+              DigitalSoluciones se reserva el derecho de modificar esta política en cualquier momento. 
+              Los cambios serán informados a través de nuestro sitio web y, cuando corresponda, mediante 
+              comunicación directa a los titulares. La versión vigente estará siempre disponible en 
+              www.digitalsoluciones.com/legal/datos.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
