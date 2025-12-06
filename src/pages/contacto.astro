@@ -36,25 +36,6 @@ const contactMethods = [
     href: `https://wa.me/57${phone}`
   }
 ];
-
-const faqs = [
-  {
-    question: '¿Cuál es el tiempo de respuesta?',
-    answer: 'Respondemos a todas las consultas en menos de 24 horas. Por WhatsApp, la respuesta suele ser inmediata en horario laboral.'
-  },
-  {
-    question: '¿Ofrecen servicio a domicilio?',
-    answer: 'Sí, para reparaciones de equipos ofrecemos servicio a domicilio en Bogotá. También podemos coordinar recogida y entrega.'
-  },
-  {
-    question: '¿Cómo son las tutorías?',
-    answer: 'Las tutorías pueden ser presenciales o virtuales, según tu preferencia. Diseñamos un plan personalizado según tu nivel y objetivos.'
-  },
-  {
-    question: '¿Tienen garantía en reparaciones?',
-    answer: 'Sí, todas nuestras reparaciones incluyen garantía. El tiempo varía según el tipo de servicio, pero generalmente es de 30 a 90 días.'
-  }
-];
 ---
 
 <Layout 
@@ -114,42 +95,6 @@ const faqs = [
               )}
             </div>
           </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQs -->
-  <section class="py-16 relative">
-    <div class="absolute inset-0">
-      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,rgba(0,255,170,0.05)_0%,transparent_60%)]"></div>
-    </div>
-    
-    <div class="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-12">
-        <span class="inline-block text-primary/80 text-xs font-semibold tracking-[0.3em] uppercase mb-4 border border-primary/20 px-4 py-2 rounded-full">
-          ? FAQ
-        </span>
-        <h2 class="text-3xl md:text-4xl font-bold text-light">
-          Preguntas <span class="text-primary">frecuentes</span>
-        </h2>
-      </div>
-      
-      <div class="space-y-4">
-        {faqs.map((faq) => (
-          <details class="group bg-dark/30 border border-light/5 rounded-xl overflow-hidden hover:border-primary/20 transition-colors">
-            <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
-              <span class="text-light font-medium pr-4">{faq.question}</span>
-              <span class="text-primary transform group-open:rotate-45 transition-transform duration-300">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12m6-6H6"/>
-                </svg>
-              </span>
-            </summary>
-            <div class="px-6 pb-6">
-              <p class="text-light/60 leading-relaxed">{faq.answer}</p>
-            </div>
-          </details>
         ))}
       </div>
     </div>
