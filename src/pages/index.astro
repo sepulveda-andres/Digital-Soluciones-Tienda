@@ -25,12 +25,6 @@ const services = [
     href: '/servicios'
   }
 ];
-
-const stats = [
-  { value: '2024', label: 'Año de inicio' },
-  { value: '100%', label: 'Compromiso' },
-  { value: '24/7', label: 'Disponibilidad' }
-];
 ---
 
 <Layout 
@@ -66,7 +60,7 @@ const stats = [
           <span class="text-primary">Innovación</span> y <span class="text-primary">tecnología</span> al servicio de tu negocio.
         </p>
         
-        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16">
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Button href="/servicios" variant="primary" size="lg">
             <span class="flex items-center gap-2">
               Explorar Servicios
@@ -79,16 +73,6 @@ const stats = [
               Contactar
             </span>
           </Button>
-        </div>
-
-        <!-- Stats -->
-        <div class="grid grid-cols-3 gap-8 max-w-2xl mx-auto">
-          {stats.map((stat) => (
-            <div class="text-center">
-              <div class="text-3xl md:text-4xl font-bold text-primary mb-1">{stat.value}</div>
-              <div class="text-light/50 text-sm">{stat.label}</div>
-            </div>
-          ))}
         </div>
       </div>
     </div>
